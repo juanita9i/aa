@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>블라썸 플라워 | 꽃다발 · 꽃바구니 배달</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #e89ab8;
+      --secondary: #a8d5ba;
+      --text: #4a4a4a;
+      --light: #fffaf5;
+      --dark: #333;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1740&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px 80px;
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+    }
+    .slogan { font-size: 1.3rem; opacity: 0.9; }
+    nav {
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 15px 0;
+    }
+    nav a {
+      color: var(--dark);
+      text-decoration: none;
+      margin: 0 25px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--primary); }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    .section-title {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      margin: 60px 0 40px;
+      color: var(--dark);
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 30px;
+      margin-bottom: 80px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+    }
+    .card img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+    }
+    .card-info {
+      padding: 20px;
+    }
+    .card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: var(--dark);
+    }
+    .price {
+      color: var(--primary);
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 10px 0;
+    }
+    .old-price {
+      color: #999;
+      text-decoration: line-through;
+      font-size: 1rem;
+      margin-left: 10px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      margin-top: 15px;
+      transition: background 0.3s;
+    }
+    .btn:hover { background: #d67ea0; }
+
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 50px 20px 30px;
+      margin-top: 80px;
+    }
+    footer a { color: var(--secondary); text-decoration: none; }
+
+    @media (max-width: 768px) {
+      header { padding: 80px 15px 60px; }
+      .logo { font-size: 2.8rem; }
+      nav ul { flex-direction: column; }
+      nav a { margin: 12px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Blossom Flower</h1>
+  <p class="slogan">소중한 순간을 더 아름답게, 문 앞까지 배달해 드려요 🌸</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#">홈</a></li>
+    <li><a href="#">꽃다발</a></li>
+    <li><a href="#">꽃바구니</a></li>
+    <li><a href="#">화환·화분</a></li>
+    <li><a href="#">정기구독</a></li>
+    <li><a href="#">이벤트</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+
+  <h2 class="section-title">인기 상품</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1526045478516-99145907023c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="장미 꽃다발">
+      <div class="card-info">
+        <h3>러블리 로즈 꽃다발</h3>
+        <p class="price">59,000원 <span class="old-price">75,000원</span></p>
+        <p>20송이 이상 장미 + 안개꽃</p>
+        <a href="#" class="btn">자세히 보기</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="파스텔 꽃바구니">
+      <div class="card-info">
+        <h3>파스텔 드림 바구니</h3>
+        <p class="price">89,000원</p>
+        <p>수국·튤립·장미 혼합</p>
+        <a href="#" class="btn">자세히 보기</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d26?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="개업 화분">
+      <div class="card-info">
+        <h3>행운의 개업 화분</h3>
+        <p class="price">120,000원</p>
+        <p>안스리움 + 관엽식물 세트</p>
+        <a href="#" class="btn">자세히 보기</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1526045651413-3e5c1acf1c3c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="축하 화환">
+      <div class="card-info">
+        <h3>축하 3단 화환</h3>
+        <p class="price">180,000원</p>
+        <p>전국 당일 배송 가능</p>
+        <a href="#" class="btn">자세히 보기</a>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  <p>블라썸 플라워 | 서울 강남구 꽃길 123 | 고객센터 02-1234-5678 (10:00~19:00)</p>
+  <p>사업자등록번호: 123-45-67890 | 통신판매업신고: 2025-서울강남-9999</p>
+  <p>&copy; 2026 Blossom Flower. All Rights Reserved. 🌷</p>
+</footer>
+
+</body>
+</html>
